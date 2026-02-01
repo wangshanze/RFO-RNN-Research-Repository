@@ -1,0 +1,4 @@
+Model Name: FX1
+    Total Parameters: 4353
+    Model Size (MB): 0.0166
+    Training Time (seconds): 19.14

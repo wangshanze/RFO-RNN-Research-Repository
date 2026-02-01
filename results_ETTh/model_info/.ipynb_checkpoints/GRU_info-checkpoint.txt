@@ -1,0 +1,4 @@
+Model Name: GRU
+    Total Parameters: 3873
+    Model Size (MB): 0.0148
+    Training Time (seconds): 4.85

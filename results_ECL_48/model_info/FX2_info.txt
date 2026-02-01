@@ -1,0 +1,4 @@
+Model Name: FX2
+    Total Parameters: 4353
+    Model Size (MB): 0.0166
+    Training Time (seconds): 55.80

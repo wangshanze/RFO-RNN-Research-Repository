@@ -1,0 +1,4 @@
+Model Name: Caputo_FractionalRNN
+    Total Parameters: 5697
+    Model Size (MB): 0.0217
+    Training Time (seconds): 490.19

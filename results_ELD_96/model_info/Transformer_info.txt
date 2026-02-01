@@ -1,0 +1,4 @@
+Model Name: Transformer
+    Total Parameters: 562497
+    Model Size (MB): 2.1458
+    Training Time (seconds): 5.79

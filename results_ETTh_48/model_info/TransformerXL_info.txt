@@ -1,0 +1,4 @@
+Model Name: TransformerXL
+    Total Parameters: 200961
+    Model Size (MB): 0.7666
+    Training Time (seconds): 19.83
