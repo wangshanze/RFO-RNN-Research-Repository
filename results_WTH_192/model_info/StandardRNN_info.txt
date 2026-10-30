@@ -1,4 +1,0 @@
-Model Name: StandardRNN
-    Total Parameters: 4993
-    Model Size (MB): 0.0190
-    Training Time (seconds): 4.22

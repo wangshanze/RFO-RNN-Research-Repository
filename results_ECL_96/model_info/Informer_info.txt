@@ -1,4 +1,0 @@
-Model Name: Informer
-    Total Parameters: 100161
-    Model Size (MB): 0.3821
-    Training Time (seconds): 8.88

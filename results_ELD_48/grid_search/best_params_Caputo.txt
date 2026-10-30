@@ -1,4 +1,0 @@
-Best Model: Caputo
-alpha: 0.3
-memory_length: 20
-MSE: 272155.375000

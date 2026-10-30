@@ -1,4 +1,0 @@
-Model Name: LSTM
-    Total Parameters: 19777
-    Model Size (MB): 0.0754
-    Training Time (seconds): 5.11
