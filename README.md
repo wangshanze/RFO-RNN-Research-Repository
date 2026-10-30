@@ -63,7 +63,7 @@ RFO-RNN-Research-Repository/
 
 ## 3. Installation 🛠️
 
-Python 3.9+ is required. A Conda environment is recommended
+Python 3.9+ is required. A Conda environment is recommended.
 
 ```bash
 pip install -r requirements.txt
